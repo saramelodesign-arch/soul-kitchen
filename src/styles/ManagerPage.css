@@ -1,0 +1,123 @@
+/* MANAGER — Painel do Gestor */
+
+/* Wrapper principal da página do gestor */
+.manager-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: var(--space-lg) var(--space-md);
+}
+
+.manager-page h2 {
+  margin-bottom: var(--space-sm);
+}
+
+.manager-page > p {
+  text-align: center;
+  margin-bottom: var(--space-lg);
+  color: var(--color-muted);
+}
+
+/* Formulário de criação/edição */
+
+.menu-form {
+  background: white;
+  padding: var(--space-lg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  margin-bottom: var(--space-xl);
+  display: grid;
+  gap: var(--space-md);
+}
+
+.menu-form input,
+.menu-form select,
+.menu-form textarea {
+  margin-bottom: 0; /* já tem gap no grid */
+}
+
+.menu-form button {
+  justify-self: flex-start;
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-primary);
+  color: white;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.menu-form button:hover {
+  background-color: var(--color-primary-dark);
+}
+
+/* Lista de pratos do gestor */
+
+.menu-list {
+  list-style: none;
+  padding: 0;
+  margin-top: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+/* Cada item do menu (já tinha base em App.css) */
+.menu-item {
+  background: white;
+  padding: var(--space-md);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+/* Linha de info principal */
+.menu-item strong {
+  font-size: 1rem;
+  color: var(--color-primary-dark);
+}
+
+.menu-item small {
+  color: var(--color-muted);
+}
+
+/* Botões de ação */
+.menu-item button {
+  margin-top: var(--space-xs);
+}
+
+/* Botões lado a lado, mas compactos */
+.btn-edit,
+.btn-delete {
+  width: auto;
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-right: var(--space-sm);
+}
+
+/* Editar: tom mais suave */
+.btn-edit {
+  background-color: var(--color-secondary);
+  color: var(--color-dark);
+}
+
+.btn-edit:hover {
+  filter: brightness(0.95);
+}
+
+/* Apagar: tom de alerta */
+.btn-delete {
+  background-color: var(--color-error);
+  color: white;
+}
+
+.btn-delete:hover {
+  filter: brightness(0.9);
+}

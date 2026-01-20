@@ -1,0 +1,135 @@
+/* KITCHEN PAGE */
+
+/* Wrapper da página */
+.kitchen-page {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: var(--space-lg) var(--space-md);
+  align-items: center;
+}
+
+/* Título */
+.kitchen-page h2 {
+  text-align: center;
+  margin-bottom: var(--space-md);
+}
+
+/* LISTA DE PEDIDOS */
+
+.order-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-md);
+  width: 100%;
+}
+
+/* CARD DE CADA PEDIDO */
+
+.order-card {
+  background: white;
+  padding: var(--space-lg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto var(--space-md);
+  transition: var(--transition);
+}
+
+.order-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+/* Header do pedido */
+.order-card h3 {
+  margin-bottom: var(--space-xs);
+  font-size: 1.2rem;
+  color: var(--color-primary-dark);
+}
+
+.order-card p strong {
+  color: var(--color-primary);
+}
+
+/* LISTA DE ITENS NO PEDIDO */
+
+.order-items {
+  margin: var(--space-sm) 0 var(--space-md);
+  padding-left: var(--space-sm);
+}
+
+.order-items li {
+  margin-bottom: var(--space-xs);
+}
+
+/* ESTADOS DO PEDIDO (cores) */
+
+.order-status {
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  display: inline-block;
+  margin-bottom: var(--space-md);
+}
+
+/* Pendente */
+.status-pendente {
+  background-color: #fff5c2;
+  color: #a88b00;
+}
+
+/* Em confeção */
+.status-emconfeccao {
+  background-color: #cfe7ff;
+  color: #1a5da3;
+}
+
+/* Pronto */
+.status-pronto {
+  background-color: #d4f8d4;
+  color: #2f7d32;
+}
+
+/* Entregue */
+.status-entregue {
+  background-color: #ececec;
+  color: #666;
+}
+
+/* BOTÕES DE AÇÃO */
+
+.status-btn {
+  width: auto;
+  display: inline-block;
+  padding: var(--space-sm);
+  border-radius: var(--radius-sm);
+  font-weight: 500;
+  margin-top: var(--space-sm);
+  cursor: pointer;
+  transition: var(--transition);
+  border: none;
+}
+
+/* Botão genérico */
+.status-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+/* Cores personalizadas */
+.status-btn.em-confeccao {
+  background-color: var(--color-info);
+  color: white;
+}
+
+.status-btn.pronto {
+  background-color: var(--color-success);
+  color: white;
+}
+
+.status-btn.entregue {
+  background-color: var(--color-muted);
+  color: white;
+}

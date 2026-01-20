@@ -1,0 +1,132 @@
+/* CONSUMER — Menu, Dish Cards e Carrinho */
+
+/* Grelha responsiva dos pratos */
+.consumer-menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--space-lg);
+  margin-top: var(--space-lg);
+}
+
+/* Cada card de prato */
+.dish-card {
+  background: white;
+  padding: var(--space-lg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 220px;
+}
+
+.dish-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.dish-card h4 {
+  margin-bottom: var(--space-sm);
+  font-size: 1.2rem;
+  color: var(--color-primary-dark);
+}
+
+.dish-card p {
+  margin-bottom: var(--space-xs);
+  font-size: 0.95rem;
+}
+
+.dish-card button {
+  margin-top: var(--space-sm);
+  align-self: flex-start;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  width: auto; /* deixa o botão do tamanho do texto */
+}
+
+
+.dish-card button:hover {
+  background-color: var(--color-primary-dark);
+}
+
+/* Carrinho */
+.cart {
+  background: white;
+  padding: var(--space-lg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  margin-top: var(--space-xl);
+  animation: fadeIn 0.3s ease;
+}
+
+.cart h3 {
+  margin-bottom: var(--space-md);
+}
+
+.cart ul {
+  padding: 0;
+  margin-bottom: var(--space-md);
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-sm);
+  padding-bottom: var(--space-xs);
+  border-bottom: 1px solid #eee;
+}
+
+.cart-item:last-child {
+  border-bottom: none;
+}
+
+/* Botão Finalizar Pedido */
+.cart button {
+  display: block;
+  margin: var(--space-md) auto 0;
+  background-color: var(--color-primary);
+  color: white;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.cart button:hover {
+  background-color: var(--color-primary-dark);
+}
+
+/* Animação suave */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Secções / Categorias do Menu */
+
+.menu-section {
+  margin-bottom: var(--space-xl);
+}
+
+.category-title {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: var(--space-md);
+  color: var(--color-primary-dark);
+  border-left: 6px solid var(--color-primary);
+  padding-left: var(--space-sm);
+}
+
+.empty-category {
+  color: var(--color-muted);
+  font-style: italic;
+}
+

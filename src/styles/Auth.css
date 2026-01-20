@@ -1,0 +1,80 @@
+/* AUTH — Páginas de Login e Registo */
+
+/* Wrapper geral: centra tudo verticalmente */
+.auth-wrapper {
+  min-height: 70vh;                  /* centra verticalmente */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card do formulário */
+.auth-card {
+  background: white;
+  padding: var(--space-xl);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  width: min(100%, 420px);
+  animation: fadeIn 0.4s ease;
+}
+
+/* Título */
+.auth-card h2 {
+  text-align: center;
+  margin-bottom: var(--space-lg);
+  font-size: 1.8rem;
+  color: var(--color-primary-dark);
+}
+
+/* Inputs */
+.auth-card input,
+.auth-card select {
+  margin-bottom: var(--space-md);
+  font-size: 1rem;
+  padding: var(--space-sm);
+}
+
+/* Botão principal */
+.auth-card button {
+  width: 100%;
+  margin-top: var(--space-sm);
+  font-size: 1rem;
+  padding: var(--space-sm);
+  background-color: var(--color-primary);
+  color: white;
+  border-radius: var(--radius-sm);
+  transition: var(--transition);
+}
+
+.auth-card button:hover {
+  background-color: var(--color-primary-dark);
+}
+
+/* Link para registar/login */
+.auth-link {
+  text-align: center;
+  margin-top: var(--space-md);
+  font-size: 0.95rem;
+}
+
+.auth-link a {
+  color: var(--color-primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-link a:hover {
+  text-decoration: underline;
+}
+
+/* Suavidade ao aparecer */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,391 @@
+/*1. RESET GLOBAL*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--color-light);
+  color: var(--color-dark);
+  line-height: 1.6;
+}
+
+/* AQUI é onde o React monta a app (index.html → <div id="root"></div>) */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+
+
+/* 2. DESIGN TOKENS (SOUL KITCHEN)*/
+
+:root {
+  /* Cores principais */
+  --color-primary: #8c4a51;      /* vinho suave */
+  --color-primary-dark: #623036;
+  --color-secondary: #f5d7b0;    /* pêssego */
+  --color-accent: #d9a796;       /* rosa queimado */
+
+  --color-dark: #2c1f20;
+  --color-light: #fff9f6;
+  --color-muted: #999;
+
+  /* Estados */
+  --color-success: #4caf50;
+  --color-warning: #e5a100;
+  --color-error: #d9534f;
+  --color-info: #6a8fd4;
+
+  /* Raios e sombras */
+  --radius-sm: 4px;
+  --radius: 8px;
+  --radius-lg: 16px;
+
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.08);
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  --shadow-lg: 0 8px 20px rgba(0, 0, 0, 0.2);
+
+  /* Espaçamentos */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+
+  /* Transições */
+  --transition: 0.2s ease;
+  --transition-slow: 0.35s ease;
+}
+
+/* 3. BASE */
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+p {
+  margin-bottom: var(--space-sm);
+}
+
+h1 {
+  font-size: 2.2rem;
+  margin-bottom: var(--space-md);
+}
+
+h2 {
+  text-align: center;
+  font-size: 1.6rem;
+  margin-bottom: var(--space-md);
+}
+
+h3 {
+  font-size: 1.3rem;
+  margin-bottom: var(--space-sm);
+}
+
+small {
+  color: var(--color-muted);
+}
+
+/* Layout principal (ver Layout.jsx: header / main / footer) */
+
+main {
+  flex: 1; /* Faz o main ocupar todo o espaço possível */
+  padding: var(--space-lg) var(--space-md);
+}
+
+
+/* Containers utilitários para centrar conteúdo */
+
+.container {
+  width: min(100%, 1100px);
+  margin: 0 auto;
+}
+
+.section {
+  margin-bottom: var(--space-xl);
+}
+
+/* 4. NAVBAR */
+
+.navbar {
+  background-color: var(--color-primary);
+  padding: 12px 0;
+  color: white;
+  box-shadow: var(--shadow);
+}
+
+.nav-container {
+  width: min(100%, 1100px);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-brand a {
+  color: white;
+  font-size: 22px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 16px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.nav-links a:hover {
+  opacity: 0.8;
+  text-decoration: none;
+}
+
+.nav-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.logout-btn {
+  background-color: white;
+  color: var(--color-primary);
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.logout-btn:hover {
+  background-color: var(--color-secondary);
+}
+
+/* 5. FOOTER */
+
+footer {
+  background-color: var(--color-dark);
+  color: var(--color-light);
+  text-align: center;
+  padding: 14px 0;
+  margin-top: 40px;
+  font-size: 0.9rem;
+}
+
+/*6. BOTÕES */
+
+button,
+.btn {
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-sm);
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: var(--transition);
+  width: auto;
+  display: inline-block;
+}
+
+/* Primário */
+.btn-primary,
+button.btn-primary {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-primary-dark);
+}
+
+/* Secundário */
+.btn-secondary {
+  background-color: var(--color-secondary);
+  color: var(--color-dark);
+}
+
+.btn-secondary:hover {
+  filter: brightness(0.95);
+}
+
+/* Perigo */
+.btn-danger {
+  background-color: var(--color-error);
+  color: white;
+}
+
+.btn-danger:hover {
+  filter: brightness(0.9);
+}
+
+/* Ghost */
+.btn-ghost {
+  background: transparent;
+  color: var(--color-primary);
+}
+
+.btn-ghost:hover {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+/* Desativado */
+button:disabled,
+.btn:disabled {
+  background-color: var(--color-muted);
+  cursor: not-allowed;
+}
+
+/* 7. FORMULÁRIOS */
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: var(--space-sm);
+  border: 1px solid #ccc;
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--space-md);
+  transition: var(--transition);
+  background-color: white;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-sm);
+}
+
+/* 8. ALERTAS / MENSAGENS */
+
+.alert {
+  padding: var(--space-sm);
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--space-md);
+  font-weight: 500;
+}
+
+.alert-success {
+  background: var(--color-success);
+  color: white;
+}
+
+.alert-error {
+  background: var(--color-error);
+  color: white;
+}
+
+.alert-warning {
+  background: var(--color-warning);
+  color: white;
+}
+
+.alert-info {
+  background: var(--color-info);
+  color: white;
+}
+
+/* Mensagem simples de sucesso (ConsumerPage) */
+.success {
+  background: var(--color-success);
+  color: white;
+  padding: var(--space-sm);
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--space-md);
+}
+
+/*  9. CARDS E LISTAS */
+
+.menu-card,
+.menu-item,
+.order-card {
+  background: white;
+  padding: var(--space-lg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  margin-bottom: var(--space-md);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* 10. PÁGINAS */
+
+/* HOME PAGE */
+
+.home-page {
+  width: min(100%, 1100px);
+  margin: 0 auto;
+}
+
+/* Hero principal */
+.hero {
+  padding: var(--space-xl) var(--space-md);
+  background: linear-gradient(
+      rgba(44, 31, 32, 0.65),
+      rgba(44, 31, 32, 0.65)
+    ),
+    url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4")
+      center/cover no-repeat;
+  color: white;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  margin-bottom: var(--space-xl);
+  text-align: center;
+}
+
+.hero-title {
+  font-size: 3rem;
+  margin-bottom: var(--space-sm);
+  letter-spacing: 2px;
+}
+
+.hero-subtitle {
+  font-size: 1.4rem;
+  margin-bottom: var(--space-md);
+  opacity: 0.9;
+}
+
+.hero-cta {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-md);
+  margin-top: var(--space-md);
+}
+
+/* Texto introdutório */
+.intro {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.intro p {
+  font-size: 1.05rem;
+  margin-bottom: var(--space-md);
+}
+

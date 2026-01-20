@@ -1,0 +1,1177 @@
+{
+  "menu": [
+    {
+      "id": "b1f7",
+      "name": "O Acordar da Alma",
+      "category": "entrada",
+      "price": 4.5,
+      "description": "Creme leve de manjericão e lima, servido com gotas de azeite aromático para despertar os sentidos."
+    },
+    {
+      "id": "6120",
+      "name": "Luz do Jardim",
+      "category": "entrada",
+      "price": 5.2,
+      "description": "Mix fresco de folhas verdes com pétalas comestíveis e vinagrete cítrico."
+    },
+    {
+      "id": "241b",
+      "name": "Equilíbrio da Terra",
+      "category": "prato-principal",
+      "price": 13.5,
+      "description": "Risotto cremoso de cogumelos selvagens com toque de vinho branco."
+    },
+    {
+      "id": "6931",
+      "name": "Raiz do Espírito",
+      "category": "prato-principal",
+      "price": 14.9,
+      "description": "Lombos de bacalhau confitados com puré de grão e azeite de ervas."
+    },
+    {
+      "id": "6181",
+      "name": "Essência do Mar",
+      "category": "prato-principal",
+      "price": 16,
+      "description": "Salmão grelhado com crosta de ervas e legumes assados."
+    },
+    {
+      "id": "2947",
+      "name": "Neblina de Baunilha",
+      "category": "sobremesa",
+      "price": 4.5,
+      "description": "Creme ligeiro de baunilha com crocante de amêndoa."
+    },
+    {
+      "id": "1f0b",
+      "name": "Tarte Céu Aberto",
+      "category": "sobremesa",
+      "price": 5.2,
+      "description": "Tarte de maçã caramelizada com canela e crumble artesanal."
+    },
+    {
+      "id": "3e38",
+      "name": "Luz da Noite",
+      "category": "sobremesa",
+      "price": 5.8,
+      "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+    },
+    {
+      "id": "e7db",
+      "name": "Harmonia da Serra",
+      "category": "prato-principal",
+      "price": 14.8,
+      "description": "Lombo de porco lentamente assado com ervas aromáticas, acompanhado de puré de batata doce e redução de vinho tinto."
+    },
+    {
+      "id": "531a",
+      "name": "Essência do Sol",
+      "category": "prato-principal",
+      "price": 13.9,
+      "description": "Massa fresca com pesto de manjericão caseiro, tomate confitado e lascas de parmesão, criando um prato vibrante e reconfortante."
+    },
+    {
+      "id": "c593",
+      "name": "Névoa de Doçura",
+      "category": "sobremesa",
+      "price": 4.9,
+      "description": "Panna cotta de baunilha com compota artesanal de frutos silvestres e toque de hortelã"
+    },
+    {
+      "id": "f0bc",
+      "name": "Sussurro de Caramelo",
+      "category": "sobremesa",
+      "price": 5,
+      "description": "Cremoso pudim de caramelo com flor de sal e crocante de amêndoas torradas."
+    },
+    {
+      "id": "dc86",
+      "name": "Melodia Verde",
+      "category": "entrada",
+      "price": 5.2,
+      "description": "Carpaccio de courgette com limão, azeite aromático e lascas de parmesão, criando uma entrada leve e fresca."
+    },
+    {
+      "id": "de93",
+      "name": "Suspiro da Floresta",
+      "category": "entrada",
+      "price": 6.2,
+      "description": "Cogumelos salteados com alho, tomilho e manteiga dourada, servidos com pão rústico artesanal."
+    },
+    {
+      "id": "a554",
+      "name": "Aurora de Raízes",
+      "category": "entrada",
+      "price": 6,
+      "description": "Creme suave de cenoura e gengibre, finalizado com um fio de natas e sementes tostadas."
+    }
+  ],
+  "orders": [
+    {
+      "id": "6a3b",
+      "cliente": "smelo1980@gmail.com",
+      "items": [
+        {
+          "id": "b1f7",
+          "name": "O Acordar da Alma",
+          "category": "entrada",
+          "price": 4.5,
+          "description": "Creme leve de manjericão e lima, servido com gotas de azeite aromático para despertar os sentidos."
+        },
+        {
+          "id": "a0c0",
+          "name": "Chama Interior",
+          "category": "prato-principal",
+          "price": 12.9,
+          "description": "Frango caramelizado com especiarias quentes e arroz de açafrão."
+        },
+        {
+          "id": "1f0b",
+          "name": "Tarte Céu Aberto",
+          "category": "sobremesa",
+          "price": 5.2,
+          "description": "Tarte de maçã caramelizada com canela e crumble artesanal."
+        }
+      ],
+      "status": "em confeção"
+    },
+    {
+      "id": "b7d6",
+      "cliente": "smelo1980@gmail.com",
+      "items": [
+        {
+          "id": "b1f7",
+          "name": "O Acordar da Alma",
+          "category": "entrada",
+          "price": 4.5,
+          "description": "Creme leve de manjericão e lima, servido com gotas de azeite aromático para despertar os sentidos."
+        },
+        {
+          "id": "a0c0",
+          "name": "Chama Interior",
+          "category": "prato-principal",
+          "price": 12.9,
+          "description": "Frango caramelizado com especiarias quentes e arroz de açafrão."
+        },
+        {
+          "id": "1f0b",
+          "name": "Tarte Céu Aberto",
+          "category": "sobremesa",
+          "price": 5.2,
+          "description": "Tarte de maçã caramelizada com canela e crumble artesanal."
+        }
+      ],
+      "status": "em confeção"
+    },
+    {
+      "id": "b85b",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "6120",
+          "name": "Luz do Jardim",
+          "category": "entrada",
+          "price": 5.2,
+          "description": "Mix fresco de folhas verdes com pétalas comestíveis e vinagrete cítrico."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "a67a",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        },
+        {
+          "id": "b1f7",
+          "name": "O Acordar da Alma",
+          "category": "entrada",
+          "price": 4.5,
+          "description": "Creme leve de manjericão e lima, servido com gotas de azeite aromático para despertar os sentidos."
+        },
+        {
+          "id": "2947",
+          "name": "Neblina de Baunilha",
+          "category": "sobremesa",
+          "price": 4.5,
+          "description": "Creme ligeiro de baunilha com crocante de amêndoa."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "55fa",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        },
+        {
+          "id": "b1f7",
+          "name": "O Acordar da Alma",
+          "category": "entrada",
+          "price": 4.5,
+          "description": "Creme leve de manjericão e lima, servido com gotas de azeite aromático para despertar os sentidos."
+        },
+        {
+          "id": "2947",
+          "name": "Neblina de Baunilha",
+          "category": "sobremesa",
+          "price": 4.5,
+          "description": "Creme ligeiro de baunilha com crocante de amêndoa."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "a529",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        },
+        {
+          "id": "b1f7",
+          "name": "O Acordar da Alma",
+          "category": "entrada",
+          "price": 4.5,
+          "description": "Creme leve de manjericão e lima, servido com gotas de azeite aromático para despertar os sentidos."
+        },
+        {
+          "id": "2947",
+          "name": "Neblina de Baunilha",
+          "category": "sobremesa",
+          "price": 4.5,
+          "description": "Creme ligeiro de baunilha com crocante de amêndoa."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "97bd",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "b1f7",
+          "name": "O Acordar da Alma",
+          "category": "entrada",
+          "price": 4.5,
+          "description": "Creme leve de manjericão e lima, servido com gotas de azeite aromático para despertar os sentidos."
+        },
+        {
+          "id": "2947",
+          "name": "Neblina de Baunilha",
+          "category": "sobremesa",
+          "price": 4.5,
+          "description": "Creme ligeiro de baunilha com crocante de amêndoa."
+        },
+        {
+          "id": "2947",
+          "name": "Neblina de Baunilha",
+          "category": "sobremesa",
+          "price": 4.5,
+          "description": "Creme ligeiro de baunilha com crocante de amêndoa."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "7b99",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "1f0b",
+          "name": "Tarte Céu Aberto",
+          "category": "sobremesa",
+          "price": 5.2,
+          "description": "Tarte de maçã caramelizada com canela e crumble artesanal."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "ad05",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "1f0b",
+          "name": "Tarte Céu Aberto",
+          "category": "sobremesa",
+          "price": 5.2,
+          "description": "Tarte de maçã caramelizada com canela e crumble artesanal."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "695b",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "1f0b",
+          "name": "Tarte Céu Aberto",
+          "category": "sobremesa",
+          "price": 5.2,
+          "description": "Tarte de maçã caramelizada com canela e crumble artesanal."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "6161",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "1f0b",
+          "name": "Tarte Céu Aberto",
+          "category": "sobremesa",
+          "price": 5.2,
+          "description": "Tarte de maçã caramelizada com canela e crumble artesanal."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "54eb",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        },
+        {
+          "id": "2947",
+          "name": "Neblina de Baunilha",
+          "category": "sobremesa",
+          "price": 4.5,
+          "description": "Creme ligeiro de baunilha com crocante de amêndoa."
+        },
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        }
+      ],
+      "status": "em confeção"
+    },
+    {
+      "id": "1a11",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        },
+        {
+          "id": "2947",
+          "name": "Neblina de Baunilha",
+          "category": "sobremesa",
+          "price": 4.5,
+          "description": "Creme ligeiro de baunilha com crocante de amêndoa."
+        },
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        }
+      ],
+      "status": "entregue"
+    },
+    {
+      "id": "100e",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        },
+        {
+          "id": "2947",
+          "name": "Neblina de Baunilha",
+          "category": "sobremesa",
+          "price": 4.5,
+          "description": "Creme ligeiro de baunilha com crocante de amêndoa."
+        },
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        }
+      ],
+      "status": "em confeção"
+    },
+    {
+      "id": "5c99",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        },
+        {
+          "id": "2947",
+          "name": "Neblina de Baunilha",
+          "category": "sobremesa",
+          "price": 4.5,
+          "description": "Creme ligeiro de baunilha com crocante de amêndoa."
+        },
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "4ae8",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        },
+        {
+          "id": "2947",
+          "name": "Neblina de Baunilha",
+          "category": "sobremesa",
+          "price": 4.5,
+          "description": "Creme ligeiro de baunilha com crocante de amêndoa."
+        },
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "32a4",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        },
+        {
+          "id": "2947",
+          "name": "Neblina de Baunilha",
+          "category": "sobremesa",
+          "price": 4.5,
+          "description": "Creme ligeiro de baunilha com crocante de amêndoa."
+        },
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "696e",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        },
+        {
+          "id": "2947",
+          "name": "Neblina de Baunilha",
+          "category": "sobremesa",
+          "price": 4.5,
+          "description": "Creme ligeiro de baunilha com crocante de amêndoa."
+        },
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "d98e",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        },
+        {
+          "id": "2947",
+          "name": "Neblina de Baunilha",
+          "category": "sobremesa",
+          "price": 4.5,
+          "description": "Creme ligeiro de baunilha com crocante de amêndoa."
+        },
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "f65c",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        },
+        {
+          "id": "2947",
+          "name": "Neblina de Baunilha",
+          "category": "sobremesa",
+          "price": 4.5,
+          "description": "Creme ligeiro de baunilha com crocante de amêndoa."
+        },
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "07cb",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "2947",
+          "name": "Neblina de Baunilha",
+          "category": "sobremesa",
+          "price": 4.5,
+          "description": "Creme ligeiro de baunilha com crocante de amêndoa."
+        },
+        {
+          "id": "1f0b",
+          "name": "Tarte Céu Aberto",
+          "category": "sobremesa",
+          "price": 5.2,
+          "description": "Tarte de maçã caramelizada com canela e crumble artesanal."
+        },
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        }
+      ],
+      "status": "entregue"
+    },
+    {
+      "id": "bcc8",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "2947",
+          "name": "Neblina de Baunilha",
+          "category": "sobremesa",
+          "price": 4.5,
+          "description": "Creme ligeiro de baunilha com crocante de amêndoa."
+        },
+        {
+          "id": "1f0b",
+          "name": "Tarte Céu Aberto",
+          "category": "sobremesa",
+          "price": 5.2,
+          "description": "Tarte de maçã caramelizada com canela e crumble artesanal."
+        },
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "c75c",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "2947",
+          "name": "Neblina de Baunilha",
+          "category": "sobremesa",
+          "price": 4.5,
+          "description": "Creme ligeiro de baunilha com crocante de amêndoa."
+        },
+        {
+          "id": "1f0b",
+          "name": "Tarte Céu Aberto",
+          "category": "sobremesa",
+          "price": 5.2,
+          "description": "Tarte de maçã caramelizada com canela e crumble artesanal."
+        },
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "88c6",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "2947",
+          "name": "Neblina de Baunilha",
+          "category": "sobremesa",
+          "price": 4.5,
+          "description": "Creme ligeiro de baunilha com crocante de amêndoa."
+        },
+        {
+          "id": "1f0b",
+          "name": "Tarte Céu Aberto",
+          "category": "sobremesa",
+          "price": 5.2,
+          "description": "Tarte de maçã caramelizada com canela e crumble artesanal."
+        },
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "283d",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "b1f7",
+          "name": "O Acordar da Alma",
+          "category": "entrada",
+          "price": 4.5,
+          "description": "Creme leve de manjericão e lima, servido com gotas de azeite aromático para despertar os sentidos."
+        },
+        {
+          "id": "6120",
+          "name": "Luz do Jardim",
+          "category": "entrada",
+          "price": 5.2,
+          "description": "Mix fresco de folhas verdes com pétalas comestíveis e vinagrete cítrico."
+        },
+        {
+          "id": "999c",
+          "name": "Aura de Hummus",
+          "category": "entrada",
+          "price": 4.9,
+          "description": "Hummus suave de grão e tahini, com paprika fumada e pão artesanal."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "b47c",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "1f0b",
+          "name": "Tarte Céu Aberto",
+          "category": "sobremesa",
+          "price": 5.2,
+          "description": "Tarte de maçã caramelizada com canela e crumble artesanal."
+        },
+        {
+          "id": "2947",
+          "name": "Neblina de Baunilha",
+          "category": "sobremesa",
+          "price": 4.5,
+          "description": "Creme ligeiro de baunilha com crocante de amêndoa."
+        },
+        {
+          "id": "ec43",
+          "name": "Doce Serenidade",
+          "category": "sobremesa",
+          "price": 4.8,
+          "description": "Mousse de chocolate negro com flor de sal e raspas de laranja."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "c98b",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "2947",
+          "name": "Neblina de Baunilha",
+          "category": "sobremesa",
+          "price": 4.5,
+          "description": "Creme ligeiro de baunilha com crocante de amêndoa."
+        },
+        {
+          "id": "1f0b",
+          "name": "Tarte Céu Aberto",
+          "category": "sobremesa",
+          "price": 5.2,
+          "description": "Tarte de maçã caramelizada com canela e crumble artesanal."
+        },
+        {
+          "id": "999c",
+          "name": "Aura de Hummus",
+          "category": "entrada",
+          "price": 4.9,
+          "description": "Hummus suave de grão e tahini, com paprika fumada e pão artesanal."
+        },
+        {
+          "id": "a0c0",
+          "name": "Chama Interior",
+          "category": "prato-principal",
+          "price": 12.9,
+          "description": "Frango caramelizado com especiarias quentes e arroz de açafrão."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "6e9b",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        },
+        {
+          "id": "2947",
+          "name": "Neblina de Baunilha",
+          "category": "sobremesa",
+          "price": 4.5,
+          "description": "Creme ligeiro de baunilha com crocante de amêndoa."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "f8ff",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "1f0b",
+          "name": "Tarte Céu Aberto",
+          "category": "sobremesa",
+          "price": 5.2,
+          "description": "Tarte de maçã caramelizada com canela e crumble artesanal."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "dfd3",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        },
+        {
+          "id": "2947",
+          "name": "Neblina de Baunilha",
+          "category": "sobremesa",
+          "price": 4.5,
+          "description": "Creme ligeiro de baunilha com crocante de amêndoa."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "ebd6",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "b1f7",
+          "name": "O Acordar da Alma",
+          "category": "entrada",
+          "price": 4.5,
+          "description": "Creme leve de manjericão e lima, servido com gotas de azeite aromático para despertar os sentidos."
+        },
+        {
+          "id": "999c",
+          "name": "Aura de Hummus",
+          "category": "entrada",
+          "price": 4.9,
+          "description": "Hummus suave de grão e tahini, com paprika fumada e pão artesanal."
+        }
+      ],
+      "status": "pronto"
+    },
+    {
+      "id": "2991",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        },
+        {
+          "id": "2947",
+          "name": "Neblina de Baunilha",
+          "category": "sobremesa",
+          "price": 4.5,
+          "description": "Creme ligeiro de baunilha com crocante de amêndoa."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "4a46",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "b1f7",
+          "name": "O Acordar da Alma",
+          "category": "entrada",
+          "price": 4.5,
+          "description": "Creme leve de manjericão e lima, servido com gotas de azeite aromático para despertar os sentidos."
+        },
+        {
+          "id": "999c",
+          "name": "Aura de Hummus",
+          "category": "entrada",
+          "price": 4.9,
+          "description": "Hummus suave de grão e tahini, com paprika fumada e pão artesanal."
+        },
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        }
+      ],
+      "status": "em confeção"
+    },
+    {
+      "id": "6ffd",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "2947",
+          "name": "Neblina de Baunilha",
+          "category": "sobremesa",
+          "price": 4.5,
+          "description": "Creme ligeiro de baunilha com crocante de amêndoa."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "0e89",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        },
+        {
+          "id": "2947",
+          "name": "Neblina de Baunilha",
+          "category": "sobremesa",
+          "price": 4.5,
+          "description": "Creme ligeiro de baunilha com crocante de amêndoa."
+        }
+      ],
+      "status": "entregue"
+    },
+    {
+      "id": "dbe7",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "1f0b",
+          "name": "Tarte Céu Aberto",
+          "category": "sobremesa",
+          "price": 5.2,
+          "description": "Tarte de maçã caramelizada com canela e crumble artesanal."
+        },
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "e71a",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        },
+        {
+          "id": "2947",
+          "name": "Neblina de Baunilha",
+          "category": "sobremesa",
+          "price": 4.5,
+          "description": "Creme ligeiro de baunilha com crocante de amêndoa."
+        }
+      ],
+      "status": "pronto"
+    },
+    {
+      "id": "34cd",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        },
+        {
+          "id": "1f0b",
+          "name": "Tarte Céu Aberto",
+          "category": "sobremesa",
+          "price": 5.2,
+          "description": "Tarte de maçã caramelizada com canela e crumble artesanal."
+        }
+      ],
+      "status": "pronto"
+    },
+    {
+      "id": "4e45",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "b1f7",
+          "name": "O Acordar da Alma",
+          "category": "entrada",
+          "price": 4.5,
+          "description": "Creme leve de manjericão e lima, servido com gotas de azeite aromático para despertar os sentidos."
+        },
+        {
+          "id": "999c",
+          "name": "Aura de Hummus",
+          "category": "entrada",
+          "price": 4.9,
+          "description": "Hummus suave de grão e tahini, com paprika fumada e pão artesanal."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "fe65",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "1f0b",
+          "name": "Tarte Céu Aberto",
+          "category": "sobremesa",
+          "price": 5.2,
+          "description": "Tarte de maçã caramelizada com canela e crumble artesanal."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "a13b",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "dfef",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "db71",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        },
+        {
+          "id": "ec43",
+          "name": "Doce Serenidade",
+          "category": "sobremesa",
+          "price": 4.8,
+          "description": "Mousse de chocolate negro com flor de sal e raspas de laranja."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "a887",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "ec43",
+          "name": "Doce Serenidade",
+          "category": "sobremesa",
+          "price": 4.8,
+          "description": "Mousse de chocolate negro com flor de sal e raspas de laranja."
+        },
+        {
+          "id": "f0bc",
+          "name": "Sussurro de Caramelo",
+          "category": "sobremesa",
+          "price": 5,
+          "description": "Cremoso pudim de caramelo com flor de sal e crocante de amêndoas torradas."
+        },
+        {
+          "id": "1f0b",
+          "name": "Tarte Céu Aberto",
+          "category": "sobremesa",
+          "price": 5.2,
+          "description": "Tarte de maçã caramelizada com canela e crumble artesanal."
+        }
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "947c",
+      "cliente": "sara_tavars@hotmail.com",
+      "items": [
+        {
+          "id": "3e38",
+          "name": "Luz da Noite",
+          "category": "sobremesa",
+          "price": 5.8,
+          "description": "Cheesecake de frutos vermelhos com toque de hortelã."
+        }
+      ],
+      "status": "pendente"
+    }
+  ],
+  "users": [
+    {
+      "id": "b281",
+      "name": "Sara Melo",
+      "email": "smelo1980@gmail.com",
+      "password": "12345",
+      "role": "gestor"
+    },
+    {
+      "id": "5601",
+      "name": "Sara Tavares",
+      "email": "sara_tavars@hotmail.com",
+      "password": "54321",
+      "role": "consumidor"
+    },
+    {
+      "id": "c9a3",
+      "name": "Sara Tavares Melo",
+      "email": "saramelo.design@gmail.com",
+      "password": "12131",
+      "role": "cozinha"
+    }
+  ]
+}
